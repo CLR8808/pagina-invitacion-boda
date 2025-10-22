@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación de Boda</title>
+    <link rel="stylesheet" href="estilos/estilos.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Encabezado principal con imagen de la pareja -->
+    <header class="encabezado-boda">
+        <div class="capa-encabezado">
+            <div class="contenido-encabezado">
+                <h1>fulana & fulano</h1>
+                <p>Tienen el honor de invitarte a celebrar su boda</p>
+                <div class="fecha-boda">
+                    <span>15 de Junio, 2025</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        <!-- Sección de detalles de la boda -->
+        <section id="detalles">
+            <h2>Detalles de la Celebración</h2>
+            <div class="cuadricula-detalles">
+                <div class="tarjeta-detalle">
+                    <span class="icono-detalle">💒</span>
+                    <h3>Ceremonia</h3>
+                    <p>Iglesia fulana de tal</p>
+                    <p class="hora">4:00 PM</p>
+                    <a href="https://maps.google.com/?q=Iglesia+de+San+Miguel+Av+Principal+123+Centro" target="_blank"
+                        class="direccion">
+                        Av. Principal #, Centro
+                    </a>
+                    <span class="nota">(Haz clic para ver en maps)</span>
+                </div>
+                <div class="tarjeta-detalle">
+                    <span class="icono-detalle">🎉</span>
+                    <h3>Recepción</h3>
+                    <p>Salón fulano de tal</p>
+                    <p class="hora">6:30 PM</p>
+                    <a href="https://maps.google.com/?q=Salon+Jardines+del+Valle+Calle+Flores+456" target="_blank"
+                        class="direccion">
+                        Calle de tal #
+                    </a>
+                    <span class="nota">(Haz clic para ver en maps)</span>
+                </div>
+                <div class="tarjeta-detalle">
+                    <span class="icono-detalle">👗</span>
+                    <h3>Código de Vestimenta</h3>
+                    <p>Formal - Etiqueta</p>
+                    <div class="vestimenta-detalle">
+                        <p><strong>Caballeros:</strong> Traje o guayabera elegante</p>
+                        <p><strong>Damas:</strong> Vestido largo o de coctel</p>
+                    </div>
+                    <p class="nota-vestimenta">Colores pastel preferentemente</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de nuestra historia -->
+        <section id="historia">
+            <h2>Nuestra Historia</h2>
+            <div class="contenido-historia">
+                <div class="texto-historia">
+                    <p>Después de 5 años de compartir risas, sueños y aventuras, hemos decidido unir nuestras vidas para
+                        siempre.
+                        Nos sentimos bendecidos de poder celebrar este momento especial con las personas más importantes
+                        en nuestras vidas.</p>
+
+                    <p>Tu presencia hará este día aún más memorable.</p>
+                </div>
+                <div class="galeria-pareja">
+                    <div class="carrusel-contenedor" id="carrusel">
+                        <div class="carrusel-slide">
+                            <img src="imagenes/pareja.png" alt="fulana y fulano - Foto 1">
+                            <div class="carrusel-caption">Nuestro viaje juntos</div>
+                        </div>
+                        <div class="carrusel-slide">
+                            <img src="imagenes/pareja2.png" alt="fulana y fulano - Foto 2">
+                            <div class="carrusel-caption">Momentos especiales</div>
+                        </div>
+                        <div class="carrusel-slide">
+                            <img src="imagenes/pareja3.png" alt="fulana y fulano - Foto 3">
+                            <div class="carrusel-caption">Aventuras compartidas</div>
+                        </div>
+                    </div>
+                    <button class="carrusel-btn carrusel-prev" id="prevBtn">&#10094;</button>
+                    <button class="carrusel-btn carrusel-next" id="nextBtn">&#10095;</button>
+                    <div class="carrusel-indicadores" id="indicadores">
+                        <span class="indicador activo" data-index="0"></span>
+                        <span class="indicador" data-index="1"></span>
+                        <span class="indicador" data-index="2"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de confirmación -->
+        <section id="confirmacion">
+            <h2>Confirma tu Asistencia</h2>
+            <div class="contenido-confirmacion">
+                <p>Por favor, confirma tu asistencia antes del <strong>1 de Mayo, 2025</strong></p>
+
+                <div class="opciones-confirmacion">
+                    <div class="opcion-confirmacion">
+                        <span class="icono-confirmacion">✅</span>
+                        <h3>Confirmar Asistencia</h3>
+                        <p>Haz clic para enviar un mensaje directo por WhatsApp confirmando tu asistencia</p>
+                        <a href=""
+                            target="_blank" class="boton-whatsapp confirmar">
+                            Confirmar por WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="opcion-confirmacion">
+                        <span class="icono-confirmacion">❌</span>
+                        <h3>No Podré Asistir</h3>
+                        <p>Lamentablemente no podré acompañarte en este día especial</p>
+                        <a href=""
+                            target="_blank" class="boton-whatsapp no-asistir">
+                            Informar por WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="instrucciones-whatsapp">
+                    <h4>¿Cómo funciona?</h4>
+                    <ol>
+                        <li>Haz clic en el botón correspondiente</li>
+                        <li>Se abrirá WhatsApp con un mensaje pre-escrito</li>
+                        <li>Envía el mensaje y listo</li>
+                    </ol>
+                    <p class="nota-importante">* También puedes escribirnos directamente al: <strong>+52 669 255
+                            3531</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de regalos -->
+        <section id="regalos">
+            <h2>Mesa de Regalos</h2>
+            <div class="contenido-regalos">
+                <p>Tu presencia es nuestro mejor regalo, pero si deseas obsequiarnos algo,
+                    aquí tienes algunas opciones:</p>
+                <div class="opciones-regalo">
+                    <div class="opcion-regalo">
+                        <span class="icono-regalo">💝</span>
+                        <p>Mesa de regalos en Liverpool</p>
+                        <a href="https://www.liverpool.com.mx" target="_blank" class="enlace-regalo">Ver lista</a>
+                    </div>
+                    <div class="opcion-regalo">
+                        <span class="icono-regalo">✈️</span>
+                        <p>Fondo para nuestra luna de miel</p>
+                        <a href="#" class="enlace-regalo">Contribuir</a>
+                    </div>
+                    <div class="opcion-regalo">
+                        <span class="icono-regalo">🏠</span>
+                        <p>Regalos para nuestro hogar</p>
+                        <a href="https://www.amazon.com.mx" target="_blank" class="enlace-regalo">Ver wishlist</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="contenido-pie">
+            <div class="seccion-pie">
+                <h3>Contacto</h3>
+                <p>fulana: <a href="https://wa.me/526692553531">+52 123 456 7890</a></p>
+                <p>fulano: <a href="https://wa.me/526692553531">+52 123 456 7890</a></p>
+                <p><a href="mailto:bodaanayfulano2025@gmail.com">bodaanayfulano2025@gmail.com</a></p>
+            </div>
+
+            <div class="seccion-pie">
+                <h3>Hashtag de la Boda</h3>
+                <p class="hashtag">#fulanoYfulana2025</p>
+                <p>¡Comparte tus fotos con nuestro hashtag!</p>
+            </div>
+
+            <div class="seccion-pie">
+                <h3>Ubicaciones</h3>
+                <a href="https://maps.google.com/?q=Iglesia+de+San+Miguel+Av+Principal+123+Centro" target="_blank"
+                    class="enlace-ubicacion">
+                    Iglesia fulana de tal
+                </a>
+                <a href="https://maps.google.com/?q=Salon+Jardines+del+Valle+Calle+Flores+456" target="_blank"
+                    class="enlace-ubicacion">
+                    Salón fulano de tal
+                </a>
+            </div>
+        </div>
+
+        <div class="base-pie">
+            <p>© 2025 - Con la bendición de nuestras familias - fulana & fulano</p>
+        </div>
+    </footer>
+</body>
+<script src="scripts/boda.js"></script>
+</html>
